@@ -25,22 +25,7 @@ TP-Link's stock firmware does not show how long the router has been running. Thi
 4. Press **Ctrl+S** to save.
 5. Open the router page and go to **Advanced → Network → Status** — the row is there.
 
-### One-click install (from a Gist or GitHub repository)
-
-If this script is hosted on GitHub, you can skip the copy-and-paste:
-
-1. Open the page of `tplink_uptime.user.js`.
-2. Click the **Raw** button.
-3. Tampermonkey recognises the file (the URL ends in `.user.js`) and opens its install page. Click **Install**.
-
-Raw URL shapes that work:
-
-```
-https://gist.githubusercontent.com/<user>/<gist-id>/raw/tplink_uptime.user.js
-https://raw.githubusercontent.com/<user>/<repo>/<branch>/tplink_uptime.user.js
-```
-
-Installing from that same link in every browser is also the easiest way to have the script everywhere: install Tampermonkey in each browser, then repeat the three steps above. (Tampermonkey's own sync via Google Drive/Dropbox/OneDrive works too.)
+The script works per browser: repeat the steps in every browser where you want the row.
 
 ## Install as a bookmarklet (no extension needed)
 
@@ -89,12 +74,3 @@ The value shown is the router's own reported uptime — after a reboot it starts
 ## Uninstall
 
 Open the Tampermonkey Dashboard and delete the script (or remove the bookmark). Nothing remains on the router, because nothing was ever installed there.
-
-## Notes
-
-- The script is per browser and per browser profile. Install it in each browser you use.
-- Built from the stock firmware's own web files and tested against a local copy of the interface; confirmed working on the Archer C6 v4. If it misbehaves on another TP-Link model with the same interface style, open an issue in this repository.
-
-## License
-
-Feel free to use, modify and share. A link back is appreciated if you republish it.
